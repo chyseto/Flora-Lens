@@ -1,0 +1,7 @@
+{
+  "name": "FaunaScan - AI Animal Identifier",
+  "description": "An advanced animal identification tool that provides detailed information about species, types, and natural habitats using Google's Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
